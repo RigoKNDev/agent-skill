@@ -1,0 +1,24 @@
+# Control de versiones
+.git
+.gitignore
+.github/
+
+# Scripts de desarrollo
+scripts/
+
+# Tests
+tests/
+*.test.mjs
+*.spec.mjs
+
+# Config de editores
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+.env.*

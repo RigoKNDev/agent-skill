@@ -1,0 +1,44 @@
+{
+  "name": "@rigokndev/agent-skill",
+  "version": "0.1.1",
+  "description": "Instala y gestiona skills especializados en desarrollo web para OpenCode desde la línea de comandos",
+  "keywords": [
+    "opencode",
+    "skills",
+    "ai",
+    "agent",
+    "cli",
+    "llm",
+    "developer-tools",
+    "web-development"
+  ],
+  "license": "MIT",
+  "author": "RigoKNDev <rigokndev@gmail.com> (https://github.com/RigoKNDev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RigoKNDev/agent-skill.git"
+  },
+  "homepage": "https://github.com/RigoKNDev/agent-skill#readme",
+  "bugs": {
+    "url": "https://github.com/RigoKNDev/agent-skill/issues"
+  },
+  "bin": {
+    "agent-skill": "./src/index.mjs"
+  },
+  "files": [
+    "src/",
+    "skills-registry/",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
